@@ -1,88 +1,28 @@
 {
   "yesterday": [
     {
-      "home": "Real Sociedad de F\u00fatbol",
-      "away": "Real Madrid CF",
-      "league": "Primera Division",
-      "prediction": "BTTS (Yes)",
-      "kickoff": "2026-12-02T18:00:00Z",
-      "time_eat": "21:00",
-      "date_eat": "Wed 02 Dec",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": [],
-      "result": "0-4"
-    },
-    {
-      "home": "Hull City AFC",
-      "away": "Nottingham Forest FC",
-      "league": "Premier League",
-      "prediction": "Draw (X)",
-      "kickoff": "2026-12-02T19:30:00Z",
-      "time_eat": "22:30",
-      "date_eat": "Wed 02 Dec",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": [],
-      "result": "1-1"
-    },
-    {
-      "home": "Manchester City FC",
-      "away": "Leeds United FC",
-      "league": "Premier League",
-      "prediction": "Away or Draw (X2)",
-      "kickoff": "2026-12-02T19:30:00Z",
-      "time_eat": "22:30",
-      "date_eat": "Wed 02 Dec",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": [],
-      "result": "2-0"
-    },
-    {
-      "home": "Chelsea FC",
-      "away": "Crystal Palace FC",
-      "league": "Premier League",
+      "home": "Santos FC",
+      "away": "Botafogo FR",
+      "league": "Campeonato Brasileiro S\u00e9rie A",
       "prediction": "Home Win (1)",
-      "kickoff": "2026-12-02T19:30:00Z",
-      "time_eat": "22:30",
-      "date_eat": "Wed 02 Dec",
+      "kickoff": "2026-12-03T00:30:00Z",
+      "time_eat": "03:30",
+      "date_eat": "Thu 03 Dec",
       "home_form": "N/A",
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
       "h2h": [],
-      "result": "2-1"
+      "result": "4-0"
     },
     {
-      "home": "Liverpool FC",
-      "away": "Sunderland AFC",
-      "league": "Premier League",
+      "home": "CR Flamengo",
+      "away": "Chapecoense AF",
+      "league": "Campeonato Brasileiro S\u00e9rie A",
       "prediction": "Home Win (1)",
-      "kickoff": "2026-12-02T19:30:00Z",
-      "time_eat": "22:30",
-      "date_eat": "Wed 02 Dec",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": [],
-      "result": "2-1"
-    },
-    {
-      "home": "AFC Bournemouth",
-      "away": "Brighton &amp; Hove Albion FC",
-      "league": "Premier League",
-      "prediction": "Over 1.5 Goals",
-      "kickoff": "2026-12-02T20:15:00Z",
-      "time_eat": "23:15",
-      "date_eat": "Wed 02 Dec",
+      "kickoff": "2026-12-03T00:30:00Z",
+      "time_eat": "03:30",
+      "date_eat": "Thu 03 Dec",
       "home_form": "N/A",
       "away_form": "N/A",
       "home_last": [],
@@ -91,43 +31,13 @@
       "result": "0-0"
     },
     {
-      "home": "Aston Villa FC",
-      "away": "Everton FC",
-      "league": "Premier League",
-      "prediction": "Over 2.5 Goals",
-      "kickoff": "2026-12-02T20:15:00Z",
-      "time_eat": "23:15",
-      "date_eat": "Wed 02 Dec",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": [],
-      "result": "2-1"
-    },
-    {
-      "home": "Newcastle United FC",
-      "away": "Manchester United FC",
-      "league": "Premier League",
-      "prediction": "Over 0.5 First Half",
-      "kickoff": "2026-12-02T20:15:00Z",
-      "time_eat": "23:15",
-      "date_eat": "Wed 02 Dec",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": [],
-      "result": "2-1"
-    },
-    {
-      "home": "Brentford FC",
-      "away": "Arsenal FC",
-      "league": "Premier League",
-      "prediction": "Over 0.5 First Half",
-      "kickoff": "2026-12-02T20:15:00Z",
-      "time_eat": "23:15",
-      "date_eat": "Wed 02 Dec",
+      "home": "CA Paranaense",
+      "away": "S\u00e3o Paulo FC",
+      "league": "Campeonato Brasileiro S\u00e9rie A",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-03T00:30:00Z",
+      "time_eat": "03:30",
+      "date_eat": "Thu 03 Dec",
       "home_form": "N/A",
       "away_form": "N/A",
       "home_last": [],
@@ -136,22 +46,110 @@
       "result": "1-1"
     },
     {
-      "home": "FC Barcelona",
-      "away": "Club Atl\u00e9tico de Madrid",
-      "league": "Primera Division",
-      "prediction": "Away or Draw (X2)",
-      "kickoff": "2026-12-02T20:30:00Z",
-      "time_eat": "23:30",
-      "date_eat": "Wed 02 Dec",
+      "home": "SE Palmeiras",
+      "away": "Coritiba FBC",
+      "league": "Campeonato Brasileiro S\u00e9rie A",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-03T00:30:00Z",
+      "time_eat": "03:30",
+      "date_eat": "Thu 03 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": [],
+      "result": "1-1"
+    },
+    {
+      "home": "RB Bragantino",
+      "away": "Fluminense FC",
+      "league": "Campeonato Brasileiro S\u00e9rie A",
+      "prediction": "Away Win (2)",
+      "kickoff": "2026-12-03T00:30:00Z",
+      "time_eat": "03:30",
+      "date_eat": "Thu 03 Dec",
       "home_form": "N/A",
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
       "h2h": [],
       "result": "2-1"
-    }
-  ],
-  "today": [
+    },
+    {
+      "home": "Cruzeiro EC",
+      "away": "SC Internacional",
+      "league": "Campeonato Brasileiro S\u00e9rie A",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-03T00:30:00Z",
+      "time_eat": "03:30",
+      "date_eat": "Thu 03 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": [],
+      "result": "3-2"
+    },
+    {
+      "home": "CR Vasco da Gama",
+      "away": "EC Vit\u00f3ria",
+      "league": "Campeonato Brasileiro S\u00e9rie A",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-03T00:30:00Z",
+      "time_eat": "03:30",
+      "date_eat": "Thu 03 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": [],
+      "result": "3-0"
+    },
+    {
+      "home": "Gr\u00eamio FBPA",
+      "away": "Mirassol FC",
+      "league": "Campeonato Brasileiro S\u00e9rie A",
+      "prediction": "Draw (X)",
+      "kickoff": "2026-12-03T00:30:00Z",
+      "time_eat": "03:30",
+      "date_eat": "Thu 03 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": [],
+      "result": "1-0"
+    },
+    {
+      "home": "EC Bahia",
+      "away": "CA Mineiro",
+      "league": "Campeonato Brasileiro S\u00e9rie A",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-03T00:30:00Z",
+      "time_eat": "03:30",
+      "date_eat": "Thu 03 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": [],
+      "result": "2-1"
+    },
+    {
+      "home": "Clube do Remo",
+      "away": "SC Corinthians Paulista",
+      "league": "Campeonato Brasileiro S\u00e9rie A",
+      "prediction": "Away Win (2)",
+      "kickoff": "2026-12-03T00:30:00Z",
+      "time_eat": "03:30",
+      "date_eat": "Thu 03 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": [],
+      "result": "0-3"
+    },
     {
       "home": "Tottenham Hotspur FC",
       "away": "Fulham FC",
@@ -164,41 +162,11 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": [
-        {
-          "date": "2026-03-01",
-          "home": "Fulham FC",
-          "away": "Tottenham Hotspur FC",
-          "score": "2-1"
-        },
-        {
-          "date": "2025-11-29",
-          "home": "Tottenham Hotspur FC",
-          "away": "Fulham FC",
-          "score": "1-2"
-        },
-        {
-          "date": "2025-03-16",
-          "home": "Fulham FC",
-          "away": "Tottenham Hotspur FC",
-          "score": "2-0"
-        },
-        {
-          "date": "2024-12-01",
-          "home": "Tottenham Hotspur FC",
-          "away": "Fulham FC",
-          "score": "1-1"
-        },
-        {
-          "date": "2024-03-16",
-          "home": "Fulham FC",
-          "away": "Tottenham Hotspur FC",
-          "score": "3-0"
-        }
-      ]
+      "h2h": [],
+      "result": "1-1"
     }
   ],
-  "upcoming": [
+  "today": [
     {
       "home": "Telstar 1963",
       "away": "FC Groningen",
@@ -211,13 +179,26 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [
+        {
+          "date": "2026-04-04",
+          "home": "Telstar 1963",
+          "away": "FC Groningen",
+          "score": "0-2"
+        },
+        {
+          "date": "2025-09-20",
+          "home": "FC Groningen",
+          "away": "Telstar 1963",
+          "score": "2-0"
+        }
+      ]
     },
     {
       "home": "FC Bayern M\u00fcnchen",
       "away": "SC Paderborn 07",
       "league": "Bundesliga",
-      "prediction": "Home Win (1)",
+      "prediction": "Away Win (2)",
       "kickoff": "2026-12-04T19:30:00Z",
       "time_eat": "22:30",
       "date_eat": "Fri 04 Dec",
@@ -225,13 +206,20 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [
+        {
+          "date": "2020-02-21",
+          "home": "FC Bayern M\u00fcnchen",
+          "away": "SC Paderborn 07",
+          "score": "3-2"
+        }
+      ]
     },
     {
       "home": "Toulouse FC",
       "away": "Paris Saint-Germain FC",
       "league": "Ligue 1",
-      "prediction": "Away Win (2)",
+      "prediction": "Over 2.5 Goals",
       "kickoff": "2026-12-04T19:45:00Z",
       "time_eat": "22:45",
       "date_eat": "Fri 04 Dec",
@@ -239,7 +227,38 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [
+        {
+          "date": "2026-04-03",
+          "home": "Paris Saint-Germain FC",
+          "away": "Toulouse FC",
+          "score": "3-1"
+        },
+        {
+          "date": "2025-08-30",
+          "home": "Toulouse FC",
+          "away": "Paris Saint-Germain FC",
+          "score": "3-6"
+        },
+        {
+          "date": "2025-02-15",
+          "home": "Toulouse FC",
+          "away": "Paris Saint-Germain FC",
+          "score": "0-1"
+        },
+        {
+          "date": "2024-11-22",
+          "home": "Paris Saint-Germain FC",
+          "away": "Toulouse FC",
+          "score": "3-0"
+        },
+        {
+          "date": "2024-05-12",
+          "home": "Paris Saint-Germain FC",
+          "away": "Toulouse FC",
+          "score": "1-3"
+        }
+      ]
     },
     {
       "home": "Bologna FC 1909",
@@ -253,7 +272,26 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [
+        {
+          "date": "2026-04-25",
+          "home": "Bologna FC 1909",
+          "away": "AS Roma",
+          "score": "0-2"
+        },
+        {
+          "date": "2025-08-23",
+          "home": "AS Roma",
+          "away": "Bologna FC 1909",
+          "score": "1-0"
+        },
+        {
+          "date": "2025-01-12",
+          "home": "Bologna FC 1909",
+          "away": "AS Roma",
+          "score": "2-2"
+        }
+      ]
     },
     {
       "home": "Deportivo Alav\u00e9s",
@@ -267,7 +305,38 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [
+        {
+          "date": "2026-01-30",
+          "home": "RCD Espanyol de Barcelona",
+          "away": "Deportivo Alav\u00e9s",
+          "score": "1-2"
+        },
+        {
+          "date": "2025-11-02",
+          "home": "Deportivo Alav\u00e9s",
+          "away": "RCD Espanyol de Barcelona",
+          "score": "2-1"
+        },
+        {
+          "date": "2025-02-22",
+          "home": "Deportivo Alav\u00e9s",
+          "away": "RCD Espanyol de Barcelona",
+          "score": "0-1"
+        },
+        {
+          "date": "2024-09-14",
+          "home": "RCD Espanyol de Barcelona",
+          "away": "Deportivo Alav\u00e9s",
+          "score": "3-2"
+        },
+        {
+          "date": "2022-05-11",
+          "home": "Deportivo Alav\u00e9s",
+          "away": "RCD Espanyol de Barcelona",
+          "score": "2-1"
+        }
+      ]
     },
     {
       "home": "Sheffield United FC",
@@ -296,12 +365,14 @@
       "home_last": [],
       "away_last": [],
       "h2h": []
-    },
+    }
+  ],
+  "upcoming": [
     {
-      "home": "Watford FC",
-      "away": "Millwall FC",
+      "home": "Middlesbrough FC",
+      "away": "Derby County FC",
       "league": "Championship",
-      "prediction": "Away Win (2)",
+      "prediction": "Home Win (1)",
       "kickoff": "2026-12-05T12:30:00Z",
       "time_eat": "15:30",
       "date_eat": "Sat 05 Dec",
@@ -312,10 +383,10 @@
       "h2h": []
     },
     {
-      "home": "Middlesbrough FC",
-      "away": "Derby County FC",
+      "home": "Watford FC",
+      "away": "Millwall FC",
       "league": "Championship",
-      "prediction": "Home Win (1)",
+      "prediction": "Away Win (2)",
       "kickoff": "2026-12-05T12:30:00Z",
       "time_eat": "15:30",
       "date_eat": "Sat 05 Dec",
@@ -396,34 +467,6 @@
       "h2h": []
     },
     {
-      "home": "FC Augsburg",
-      "away": "1. FC K\u00f6ln",
-      "league": "Bundesliga",
-      "prediction": "Home Win (1)",
-      "kickoff": "2026-12-05T14:30:00Z",
-      "time_eat": "17:30",
-      "date_eat": "Sat 05 Dec",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": []
-    },
-    {
-      "home": "RB Leipzig",
-      "away": "1. FSV Mainz 05",
-      "league": "Bundesliga",
-      "prediction": "Home Win (1)",
-      "kickoff": "2026-12-05T14:30:00Z",
-      "time_eat": "17:30",
-      "date_eat": "Sat 05 Dec",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": []
-    },
-    {
       "home": "1. FC Union Berlin",
       "away": "Hamburger SV",
       "league": "Bundesliga",
@@ -466,12 +509,26 @@
       "h2h": []
     },
     {
-      "home": "Norwich City FC",
-      "away": "Wrexham AFC",
-      "league": "Championship",
+      "home": "FC Augsburg",
+      "away": "1. FC K\u00f6ln",
+      "league": "Bundesliga",
       "prediction": "Home Win (1)",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "time_eat": "18:00",
+      "kickoff": "2026-12-05T14:30:00Z",
+      "time_eat": "17:30",
+      "date_eat": "Sat 05 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "RB Leipzig",
+      "away": "1. FSV Mainz 05",
+      "league": "Bundesliga",
+      "prediction": "Away Win (2)",
+      "kickoff": "2026-12-05T14:30:00Z",
+      "time_eat": "17:30",
       "date_eat": "Sat 05 Dec",
       "home_form": "N/A",
       "away_form": "N/A",
@@ -550,10 +607,10 @@
       "h2h": []
     },
     {
-      "home": "Portsmouth FC",
-      "away": "West Bromwich Albion FC",
+      "home": "Norwich City FC",
+      "away": "Wrexham AFC",
       "league": "Championship",
-      "prediction": "Away Win (2)",
+      "prediction": "Home Win (1)",
       "kickoff": "2026-12-05T15:00:00Z",
       "time_eat": "18:00",
       "date_eat": "Sat 05 Dec",
@@ -595,6 +652,20 @@
       "home": "Leeds United FC",
       "away": "Ipswich Town FC",
       "league": "Premier League",
+      "prediction": "Away Win (2)",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "time_eat": "18:00",
+      "date_eat": "Sat 05 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Portsmouth FC",
+      "away": "West Bromwich Albion FC",
+      "league": "Championship",
       "prediction": "Away Win (2)",
       "kickoff": "2026-12-05T15:00:00Z",
       "time_eat": "18:00",
@@ -651,7 +722,7 @@
       "home": "Lille OSC",
       "away": "AJ Auxerre",
       "league": "Ligue 1",
-      "prediction": "Home Win (1)",
+      "prediction": "Draw (X)",
       "kickoff": "2026-12-05T16:15:00Z",
       "time_eat": "19:15",
       "date_eat": "Sat 05 Dec",
@@ -760,24 +831,10 @@
       "h2h": []
     },
     {
-      "home": "Racing Club de Lens",
-      "away": "Le Havre AC",
-      "league": "Ligue 1",
-      "prediction": "Home Win (1)",
-      "kickoff": "2026-12-05T19:45:00Z",
-      "time_eat": "22:45",
-      "date_eat": "Sat 05 Dec",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": []
-    },
-    {
       "home": "Paris FC",
       "away": "Le Mans FC",
       "league": "Ligue 1",
-      "prediction": "Home Win (1)",
+      "prediction": "Over 2.5 Goals",
       "kickoff": "2026-12-05T19:45:00Z",
       "time_eat": "22:45",
       "date_eat": "Sat 05 Dec",
@@ -788,24 +845,10 @@
       "h2h": []
     },
     {
-      "home": "AS Monaco FC",
-      "away": "Angers SCO",
+      "home": "Racing Club de Lens",
+      "away": "Le Havre AC",
       "league": "Ligue 1",
-      "prediction": "Home Win (1)",
-      "kickoff": "2026-12-05T19:45:00Z",
-      "time_eat": "22:45",
-      "date_eat": "Sat 05 Dec",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": []
-    },
-    {
-      "home": "RC Strasbourg Alsace",
-      "away": "FC Lorient",
-      "league": "Ligue 1",
-      "prediction": "Away Win (2)",
+      "prediction": "Over 1.5 Goals",
       "kickoff": "2026-12-05T19:45:00Z",
       "time_eat": "22:45",
       "date_eat": "Sat 05 Dec",
@@ -830,6 +873,34 @@
       "h2h": []
     },
     {
+      "home": "AS Monaco FC",
+      "away": "Angers SCO",
+      "league": "Ligue 1",
+      "prediction": "Over 0.5 First Half",
+      "kickoff": "2026-12-05T19:45:00Z",
+      "time_eat": "22:45",
+      "date_eat": "Sat 05 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "RC Strasbourg Alsace",
+      "away": "FC Lorient",
+      "league": "Ligue 1",
+      "prediction": "Home or Draw (1X)",
+      "kickoff": "2026-12-05T19:45:00Z",
+      "time_eat": "22:45",
+      "date_eat": "Sat 05 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
       "home": "Brentford FC",
       "away": "Manchester City FC",
       "league": "Premier League",
@@ -844,10 +915,10 @@
       "h2h": []
     },
     {
-      "home": "FC Barcelona",
-      "away": "RC Celta de Vigo",
-      "league": "Primera Division",
-      "prediction": "Away or Draw (X2)",
+      "home": "Fortuna Sittard",
+      "away": "PEC Zwolle",
+      "league": "Eredivisie",
+      "prediction": "Home Win (1)",
       "kickoff": "2026-12-05T20:00:00Z",
       "time_eat": "23:00",
       "date_eat": "Sat 05 Dec",
@@ -858,10 +929,10 @@
       "h2h": []
     },
     {
-      "home": "Fortuna Sittard",
-      "away": "PEC Zwolle",
-      "league": "Eredivisie",
-      "prediction": "Home Win (1)",
+      "home": "FC Barcelona",
+      "away": "RC Celta de Vigo",
+      "league": "Primera Division",
+      "prediction": "Away or Draw (X2)",
       "kickoff": "2026-12-05T20:00:00Z",
       "time_eat": "23:00",
       "date_eat": "Sat 05 Dec",
@@ -942,20 +1013,6 @@
       "h2h": []
     },
     {
-      "home": "Go Ahead Eagles",
-      "away": "FC Twente &#x27;65",
-      "league": "Eredivisie",
-      "prediction": "Away Win (2)",
-      "kickoff": "2026-12-06T13:30:00Z",
-      "time_eat": "16:30",
-      "date_eat": "Sun 06 Dec",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": []
-    },
-    {
       "home": "AFC Ajax",
       "away": "FC Utrecht",
       "league": "Eredivisie",
@@ -970,12 +1027,12 @@
       "h2h": []
     },
     {
-      "home": "Newcastle United FC",
-      "away": "Sunderland AFC",
-      "league": "Premier League",
-      "prediction": "Over 1.5 Goals",
-      "kickoff": "2026-12-06T14:00:00Z",
-      "time_eat": "17:00",
+      "home": "Go Ahead Eagles",
+      "away": "FC Twente &#x27;65",
+      "league": "Eredivisie",
+      "prediction": "Away Win (2)",
+      "kickoff": "2026-12-06T13:30:00Z",
+      "time_eat": "16:30",
       "date_eat": "Sun 06 Dec",
       "home_form": "N/A",
       "away_form": "N/A",
@@ -1001,7 +1058,21 @@
       "home": "ES Troyes AC",
       "away": "Olympique Lyonnais",
       "league": "Ligue 1",
-      "prediction": "Away Win (2)",
+      "prediction": "BTTS (Yes)",
+      "kickoff": "2026-12-06T14:00:00Z",
+      "time_eat": "17:00",
+      "date_eat": "Sun 06 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Newcastle United FC",
+      "away": "Sunderland AFC",
+      "league": "Premier League",
+      "prediction": "Over 1.5 Goals",
       "kickoff": "2026-12-06T14:00:00Z",
       "time_eat": "17:00",
       "date_eat": "Sun 06 Dec",
@@ -1099,7 +1170,7 @@
       "home": "Stade Rennais FC 1901",
       "away": "Stade Brestois 29",
       "league": "Ligue 1",
-      "prediction": "Away Win (2)",
+      "prediction": "Over 2.5 Goals",
       "kickoff": "2026-12-06T16:15:00Z",
       "time_eat": "19:15",
       "date_eat": "Sun 06 Dec",
@@ -1113,7 +1184,7 @@
       "home": "SV 07 Elversberg",
       "away": "VfB Stuttgart",
       "league": "Bundesliga",
-      "prediction": "Away Win (2)",
+      "prediction": "Home Win (1)",
       "kickoff": "2026-12-06T16:30:00Z",
       "time_eat": "19:30",
       "date_eat": "Sun 06 Dec",
@@ -1180,6 +1251,20 @@
       "h2h": []
     },
     {
+      "home": "Olympique de Marseille",
+      "away": "OGC Nice",
+      "league": "Ligue 1",
+      "prediction": "Over 0.5 First Half",
+      "kickoff": "2026-12-06T19:45:00Z",
+      "time_eat": "22:45",
+      "date_eat": "Sun 06 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
       "home": "AC Milan",
       "away": "Parma Calcio 1913",
       "league": "Serie A",
@@ -1194,24 +1279,10 @@
       "h2h": []
     },
     {
-      "home": "Olympique de Marseille",
-      "away": "OGC Nice",
-      "league": "Ligue 1",
-      "prediction": "Home Win (1)",
-      "kickoff": "2026-12-06T19:45:00Z",
-      "time_eat": "22:45",
-      "date_eat": "Sun 06 Dec",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": []
-    },
-    {
       "home": "Club Atl\u00e9tico de Madrid",
       "away": "Real Betis Balompi\u00e9",
       "league": "Primera Division",
-      "prediction": "BTTS (Yes)",
+      "prediction": "Away Win (2)",
       "kickoff": "2026-12-06T20:00:00Z",
       "time_eat": "23:00",
       "date_eat": "Sun 06 Dec",
@@ -1285,6 +1356,244 @@
       "kickoff": "2026-12-07T20:15:00Z",
       "time_eat": "23:15",
       "date_eat": "Mon 07 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Viking FK",
+      "away": "Feyenoord Rotterdam",
+      "league": "UEFA Champions League",
+      "prediction": "Away Win (2)",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "time_eat": "20:45",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Villarreal CF",
+      "away": "Sabah FK",
+      "league": "UEFA Champions League",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-08T17:45:00Z",
+      "time_eat": "20:45",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Blackburn Rovers FC",
+      "away": "Norwich City FC",
+      "league": "Championship",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-08T19:45:00Z",
+      "time_eat": "22:45",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Wrexham AFC",
+      "away": "Charlton Athletic FC",
+      "league": "Championship",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-08T19:45:00Z",
+      "time_eat": "22:45",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Swansea City AFC",
+      "away": "Bolton Wanderers FC",
+      "league": "Championship",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-08T19:45:00Z",
+      "time_eat": "22:45",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Queens Park Rangers FC",
+      "away": "Wolverhampton Wanderers FC",
+      "league": "Championship",
+      "prediction": "Away Win (2)",
+      "kickoff": "2026-12-08T19:45:00Z",
+      "time_eat": "22:45",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "West Bromwich Albion FC",
+      "away": "Cardiff City FC",
+      "league": "Championship",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-08T19:45:00Z",
+      "time_eat": "22:45",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Millwall FC",
+      "away": "Sheffield United FC",
+      "league": "Championship",
+      "prediction": "Away Win (2)",
+      "kickoff": "2026-12-08T19:45:00Z",
+      "time_eat": "22:45",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Birmingham City FC",
+      "away": "Watford FC",
+      "league": "Championship",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "time_eat": "23:00",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "SSC Napoli",
+      "away": "Club Brugge KV",
+      "league": "UEFA Champions League",
+      "prediction": "Away Win (2)",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "time_eat": "23:00",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Manchester United FC",
+      "away": "RB Leipzig",
+      "league": "UEFA Champions League",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "time_eat": "23:00",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Aston Villa FC",
+      "away": "Paris Saint-Germain FC",
+      "league": "UEFA Champions League",
+      "prediction": "Away Win (2)",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "time_eat": "23:00",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "FC Bayern M\u00fcnchen",
+      "away": "SK Slavia Praha",
+      "league": "UEFA Champions League",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "time_eat": "23:00",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "AS Roma",
+      "away": "Sporting Clube de Portugal",
+      "league": "UEFA Champions League",
+      "prediction": "Away Win (2)",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "time_eat": "23:00",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "FC Barcelona",
+      "away": "Manchester City FC",
+      "league": "UEFA Champions League",
+      "prediction": "Home Win (1)",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "time_eat": "23:00",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "West Ham United FC",
+      "away": "Middlesbrough FC",
+      "league": "Championship",
+      "prediction": "Away Win (2)",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "time_eat": "23:00",
+      "date_eat": "Tue 08 Dec",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "PAE AEK",
+      "away": "Galatasaray SK",
+      "league": "UEFA Champions League",
+      "prediction": "Away Win (2)",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "time_eat": "23:00",
+      "date_eat": "Tue 08 Dec",
       "home_form": "N/A",
       "away_form": "N/A",
       "home_last": [],
