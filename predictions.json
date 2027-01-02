@@ -1,6 +1,5 @@
 {
-  "yesterday": [],
-  "today": [
+  "yesterday": [
     {
       "home": "Millwall FC",
       "away": "Wolverhampton Wanderers FC",
@@ -13,41 +12,8 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": [
-        {
-          "date": "2027-01-01",
-          "home": "Millwall FC",
-          "away": "Wolverhampton Wanderers FC",
-          "score": "2-0"
-        },
-        {
-          "date": "2026-12-12",
-          "home": "Wolverhampton Wanderers FC",
-          "away": "Millwall FC",
-          "score": "1-1"
-        }
-      ]
-    },
-    {
-      "home": "Bristol City FC",
-      "away": "West Ham United FC",
-      "league": "Championship",
-      "prediction": "Away Win (2)",
-      "kickoff": "2027-01-01T15:00:00Z",
-      "time_eat": "18:00",
-      "date_eat": "Fri 01 Jan",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": [
-        {
-          "date": "2026-12-12",
-          "home": "West Ham United FC",
-          "away": "Bristol City FC",
-          "score": "2-0"
-        }
-      ]
+      "h2h": [],
+      "result": "2-0"
     },
     {
       "home": "Norwich City FC",
@@ -61,20 +27,14 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": [
-        {
-          "date": "2026-12-13",
-          "home": "Lincoln City FC",
-          "away": "Norwich City FC",
-          "score": "2-2"
-        }
-      ]
+      "h2h": [],
+      "result": "3-0"
     },
     {
       "home": "Wrexham AFC",
       "away": "Bolton Wanderers FC",
       "league": "Championship",
-      "prediction": "Home Win (1)",
+      "prediction": "Draw (X)",
       "kickoff": "2027-01-01T15:00:00Z",
       "time_eat": "18:00",
       "date_eat": "Fri 01 Jan",
@@ -82,14 +42,8 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": [
-        {
-          "date": "2026-12-11",
-          "home": "Bolton Wanderers FC",
-          "away": "Wrexham AFC",
-          "score": "1-0"
-        }
-      ]
+      "h2h": [],
+      "result": "1-2"
     },
     {
       "home": "Birmingham City FC",
@@ -103,26 +57,8 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": [
-        {
-          "date": "2026-12-12",
-          "home": "Portsmouth FC",
-          "away": "Birmingham City FC",
-          "score": "0-1"
-        },
-        {
-          "date": "2026-05-02",
-          "home": "Portsmouth FC",
-          "away": "Birmingham City FC",
-          "score": "1-1"
-        },
-        {
-          "date": "2025-11-01",
-          "home": "Birmingham City FC",
-          "away": "Portsmouth FC",
-          "score": "4-0"
-        }
-      ]
+      "h2h": [],
+      "result": "2-1"
     },
     {
       "home": "Southampton FC",
@@ -136,7 +72,23 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [],
+      "result": "2-1"
+    },
+    {
+      "home": "Bristol City FC",
+      "away": "West Ham United FC",
+      "league": "Championship",
+      "prediction": "Away Win (2)",
+      "kickoff": "2027-01-01T15:00:00Z",
+      "time_eat": "18:00",
+      "date_eat": "Fri 01 Jan",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": [],
+      "result": "1-2"
     },
     {
       "home": "Watford FC",
@@ -150,7 +102,8 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [],
+      "result": "0-1"
     },
     {
       "home": "Swansea City AFC",
@@ -164,7 +117,8 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [],
+      "result": "3-1"
     },
     {
       "home": "Derby County FC",
@@ -178,7 +132,8 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [],
+      "result": "1-1"
     },
     {
       "home": "Middlesbrough FC",
@@ -192,7 +147,8 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [],
+      "result": "7-1"
     },
     {
       "home": "West Bromwich Albion FC",
@@ -206,7 +162,8 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [],
+      "result": "1-0"
     },
     {
       "home": "Burnley FC",
@@ -220,7 +177,8 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [],
+      "result": "4-2"
     },
     {
       "home": "Leeds United FC",
@@ -234,10 +192,11 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [],
+      "result": "3-1"
     }
   ],
-  "upcoming": [
+  "today": [
     {
       "home": "Cagliari Calcio",
       "away": "Genoa CFC",
@@ -250,7 +209,38 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [
+        {
+          "date": "2026-01-12",
+          "home": "Genoa CFC",
+          "away": "Cagliari Calcio",
+          "score": "3-0"
+        },
+        {
+          "date": "2025-11-22",
+          "home": "Cagliari Calcio",
+          "away": "Genoa CFC",
+          "score": "3-3"
+        },
+        {
+          "date": "2025-03-07",
+          "home": "Cagliari Calcio",
+          "away": "Genoa CFC",
+          "score": "1-1"
+        },
+        {
+          "date": "2024-11-24",
+          "home": "Genoa CFC",
+          "away": "Cagliari Calcio",
+          "score": "2-2"
+        },
+        {
+          "date": "2024-04-29",
+          "home": "Genoa CFC",
+          "away": "Cagliari Calcio",
+          "score": "3-0"
+        }
+      ]
     },
     {
       "home": "Brighton &amp; Hove Albion FC",
@@ -264,7 +254,26 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [
+        {
+          "date": "2026-05-24",
+          "home": "Brighton &amp; Hove Albion FC",
+          "away": "Manchester United FC",
+          "score": "0-3"
+        },
+        {
+          "date": "2025-10-25",
+          "home": "Manchester United FC",
+          "away": "Brighton &amp; Hove Albion FC",
+          "score": "4-2"
+        },
+        {
+          "date": "2025-01-19",
+          "home": "Manchester United FC",
+          "away": "Brighton &amp; Hove Albion FC",
+          "score": "1-3"
+        }
+      ]
     },
     {
       "home": "Rayo Vallecano de Madrid",
@@ -278,7 +287,38 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [
+        {
+          "date": "2026-02-15",
+          "home": "Rayo Vallecano de Madrid",
+          "away": "Club Atl\u00e9tico de Madrid",
+          "score": "3-0"
+        },
+        {
+          "date": "2025-09-24",
+          "home": "Club Atl\u00e9tico de Madrid",
+          "away": "Rayo Vallecano de Madrid",
+          "score": "3-2"
+        },
+        {
+          "date": "2025-04-24",
+          "home": "Club Atl\u00e9tico de Madrid",
+          "away": "Rayo Vallecano de Madrid",
+          "score": "3-0"
+        },
+        {
+          "date": "2024-09-22",
+          "home": "Rayo Vallecano de Madrid",
+          "away": "Club Atl\u00e9tico de Madrid",
+          "score": "1-1"
+        },
+        {
+          "date": "2024-01-31",
+          "home": "Club Atl\u00e9tico de Madrid",
+          "away": "Rayo Vallecano de Madrid",
+          "score": "2-1"
+        }
+      ]
     },
     {
       "home": "ACF Fiorentina",
@@ -292,7 +332,38 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
+      "h2h": [
+        {
+          "date": "2026-04-13",
+          "home": "ACF Fiorentina",
+          "away": "SS Lazio",
+          "score": "1-0"
+        },
+        {
+          "date": "2026-01-07",
+          "home": "SS Lazio",
+          "away": "ACF Fiorentina",
+          "score": "2-2"
+        },
+        {
+          "date": "2025-01-26",
+          "home": "SS Lazio",
+          "away": "ACF Fiorentina",
+          "score": "1-2"
+        },
+        {
+          "date": "2024-09-22",
+          "home": "ACF Fiorentina",
+          "away": "SS Lazio",
+          "score": "2-1"
+        },
+        {
+          "date": "2024-02-26",
+          "home": "ACF Fiorentina",
+          "away": "SS Lazio",
+          "score": "2-1"
+        }
+      ]
     },
     {
       "home": "Torino FC",
@@ -306,21 +377,32 @@
       "away_form": "N/A",
       "home_last": [],
       "away_last": [],
-      "h2h": []
-    },
-    {
-      "home": "Sunderland AFC",
-      "away": "Hull City AFC",
-      "league": "Premier League",
-      "prediction": "Away Win (2)",
-      "kickoff": "2027-01-02T15:00:00Z",
-      "time_eat": "18:00",
-      "date_eat": "Sat 02 Jan",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": []
+      "h2h": [
+        {
+          "date": "2025-05-02",
+          "home": "Torino FC",
+          "away": "Venezia FC",
+          "score": "1-1"
+        },
+        {
+          "date": "2024-08-30",
+          "home": "Venezia FC",
+          "away": "Torino FC",
+          "score": "0-1"
+        },
+        {
+          "date": "2022-02-12",
+          "home": "Torino FC",
+          "away": "Venezia FC",
+          "score": "1-2"
+        },
+        {
+          "date": "2021-09-27",
+          "home": "Venezia FC",
+          "away": "Torino FC",
+          "score": "1-1"
+        }
+      ]
     },
     {
       "home": "Nottingham Forest FC",
@@ -369,6 +451,20 @@
       "away": "Crystal Palace FC",
       "league": "Premier League",
       "prediction": "Home Win (1)",
+      "kickoff": "2027-01-02T15:00:00Z",
+      "time_eat": "18:00",
+      "date_eat": "Sat 02 Jan",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Sunderland AFC",
+      "away": "Hull City AFC",
+      "league": "Premier League",
+      "prediction": "Away Win (2)",
       "kickoff": "2027-01-02T15:00:00Z",
       "time_eat": "18:00",
       "date_eat": "Sat 02 Jan",
@@ -545,7 +641,9 @@
       "home_last": [],
       "away_last": [],
       "h2h": []
-    },
+    }
+  ],
+  "upcoming": [
     {
       "home": "FC Internazionale Milano",
       "away": "US Sassuolo Calcio",
@@ -575,24 +673,10 @@
       "h2h": []
     },
     {
-      "home": "Udinese Calcio",
-      "away": "Atalanta BC",
+      "home": "Como 1907",
+      "away": "US Lecce",
       "league": "Serie A",
-      "prediction": "Away Win (2)",
-      "kickoff": "2027-01-03T14:00:00Z",
-      "time_eat": "17:00",
-      "date_eat": "Sun 03 Jan",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": []
-    },
-    {
-      "home": "Chelsea FC",
-      "away": "Newcastle United FC",
-      "league": "Premier League",
-      "prediction": "Home Win (1)",
+      "prediction": "Over 1.5 Goals",
       "kickoff": "2027-01-03T14:00:00Z",
       "time_eat": "17:00",
       "date_eat": "Sun 03 Jan",
@@ -617,10 +701,24 @@
       "h2h": []
     },
     {
-      "home": "Como 1907",
-      "away": "US Lecce",
+      "home": "Udinese Calcio",
+      "away": "Atalanta BC",
       "league": "Serie A",
-      "prediction": "Over 1.5 Goals",
+      "prediction": "Away Win (2)",
+      "kickoff": "2027-01-03T14:00:00Z",
+      "time_eat": "17:00",
+      "date_eat": "Sun 03 Jan",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Chelsea FC",
+      "away": "Newcastle United FC",
+      "league": "Premier League",
+      "prediction": "Home Win (1)",
       "kickoff": "2027-01-03T14:00:00Z",
       "time_eat": "17:00",
       "date_eat": "Sun 03 Jan",
@@ -743,10 +841,10 @@
       "h2h": []
     },
     {
-      "home": "Bologna FC 1909",
-      "away": "Juventus FC",
-      "league": "Serie A",
-      "prediction": "Home or Draw (1X)",
+      "home": "Racing Club de Lens",
+      "away": "Paris Saint-Germain FC",
+      "league": "Ligue 1",
+      "prediction": "Away Win (2)",
       "kickoff": "2027-01-03T19:45:00Z",
       "time_eat": "22:45",
       "date_eat": "Sun 03 Jan",
@@ -757,10 +855,10 @@
       "h2h": []
     },
     {
-      "home": "Racing Club de Lens",
-      "away": "Paris Saint-Germain FC",
-      "league": "Ligue 1",
-      "prediction": "Away Win (2)",
+      "home": "Bologna FC 1909",
+      "away": "Juventus FC",
+      "league": "Serie A",
+      "prediction": "Home or Draw (1X)",
       "kickoff": "2027-01-03T19:45:00Z",
       "time_eat": "22:45",
       "date_eat": "Sun 03 Jan",
@@ -827,8 +925,8 @@
       "h2h": []
     },
     {
-      "home": "Venezia FC",
-      "away": "AS Roma",
+      "home": "Genoa CFC",
+      "away": "AC Monza",
       "league": "Serie A",
       "prediction": "Over 1.5 Goals",
       "kickoff": "2027-01-05T17:30:00Z",
@@ -841,8 +939,8 @@
       "h2h": []
     },
     {
-      "home": "Genoa CFC",
-      "away": "AC Monza",
+      "home": "Venezia FC",
+      "away": "AS Roma",
       "league": "Serie A",
       "prediction": "Over 1.5 Goals",
       "kickoff": "2027-01-05T17:30:00Z",
@@ -859,20 +957,6 @@
       "away": "Hull City AFC",
       "league": "Premier League",
       "prediction": "Away Win (2)",
-      "kickoff": "2027-01-05T19:30:00Z",
-      "time_eat": "22:30",
-      "date_eat": "Tue 05 Jan",
-      "home_form": "N/A",
-      "away_form": "N/A",
-      "home_last": [],
-      "away_last": [],
-      "h2h": []
-    },
-    {
-      "home": "Arsenal FC",
-      "away": "Brentford FC",
-      "league": "Premier League",
-      "prediction": "Home Win (1)",
       "kickoff": "2027-01-05T19:30:00Z",
       "time_eat": "22:30",
       "date_eat": "Tue 05 Jan",
@@ -911,6 +995,20 @@
       "h2h": []
     },
     {
+      "home": "Arsenal FC",
+      "away": "Brentford FC",
+      "league": "Premier League",
+      "prediction": "Home Win (1)",
+      "kickoff": "2027-01-05T19:30:00Z",
+      "time_eat": "22:30",
+      "date_eat": "Tue 05 Jan",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
       "home": "AC Milan",
       "away": "ACF Fiorentina",
       "league": "Serie A",
@@ -932,6 +1030,132 @@
       "kickoff": "2027-01-05T20:15:00Z",
       "time_eat": "23:15",
       "date_eat": "Tue 05 Jan",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Juventus FC",
+      "away": "Torino FC",
+      "league": "Serie A",
+      "prediction": "Over 1.5 Goals",
+      "kickoff": "2027-01-06T11:30:00Z",
+      "time_eat": "14:30",
+      "date_eat": "Wed 06 Jan",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "US Lecce",
+      "away": "Parma Calcio 1913",
+      "league": "Serie A",
+      "prediction": "Home or Draw (1X)",
+      "kickoff": "2027-01-06T14:00:00Z",
+      "time_eat": "17:00",
+      "date_eat": "Wed 06 Jan",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Frosinone Calcio",
+      "away": "Bologna FC 1909",
+      "league": "Serie A",
+      "prediction": "Home Win (1)",
+      "kickoff": "2027-01-06T14:00:00Z",
+      "time_eat": "17:00",
+      "date_eat": "Wed 06 Jan",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Atalanta BC",
+      "away": "Como 1907",
+      "league": "Serie A",
+      "prediction": "Draw (X)",
+      "kickoff": "2027-01-06T17:00:00Z",
+      "time_eat": "20:00",
+      "date_eat": "Wed 06 Jan",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Crystal Palace FC",
+      "away": "Chelsea FC",
+      "league": "Premier League",
+      "prediction": "Away Win (2)",
+      "kickoff": "2027-01-06T19:30:00Z",
+      "time_eat": "22:30",
+      "date_eat": "Wed 06 Jan",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Ipswich Town FC",
+      "away": "Coventry City FC",
+      "league": "Premier League",
+      "prediction": "Away Win (2)",
+      "kickoff": "2027-01-06T19:30:00Z",
+      "time_eat": "22:30",
+      "date_eat": "Wed 06 Jan",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Fulham FC",
+      "away": "Tottenham Hotspur FC",
+      "league": "Premier League",
+      "prediction": "Away Win (2)",
+      "kickoff": "2027-01-06T19:30:00Z",
+      "time_eat": "22:30",
+      "date_eat": "Wed 06 Jan",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "SS Lazio",
+      "away": "FC Internazionale Milano",
+      "league": "Serie A",
+      "prediction": "Over 0.5 First Half",
+      "kickoff": "2027-01-06T19:45:00Z",
+      "time_eat": "22:45",
+      "date_eat": "Wed 06 Jan",
+      "home_form": "N/A",
+      "away_form": "N/A",
+      "home_last": [],
+      "away_last": [],
+      "h2h": []
+    },
+    {
+      "home": "Leeds United FC",
+      "away": "Manchester City FC",
+      "league": "Premier League",
+      "prediction": "Over 2.5 Goals",
+      "kickoff": "2027-01-06T20:15:00Z",
+      "time_eat": "23:15",
+      "date_eat": "Wed 06 Jan",
       "home_form": "N/A",
       "away_form": "N/A",
       "home_last": [],
